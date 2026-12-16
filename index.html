@@ -90,6 +90,19 @@
   }
   .bio-team { font-family: 'Oswald', sans-serif; font-weight: 600; font-size: 1rem; margin-bottom: 6px; }
   .bio-text { margin: 0; color: var(--text-primary); font-size: 0.92rem; }
+  .po-note { color: var(--text-muted); font-size: 0.85rem; margin: -6px 0 6px; }
+  .po-label { font-size: 0.8rem; font-weight: 600; color: var(--accent-gold); margin: 18px 0 8px; }
+  .matchup { background: var(--bg-surface); border: 1px solid var(--divider); border-radius: 10px; padding: 12px 14px; margin-bottom: 8px; }
+  .matchup.bye { border-left: 3px solid var(--accent-gold); }
+  .matchup-row { display: flex; align-items: baseline; }
+  .seed { font-family: 'Oswald', sans-serif; font-weight: 700; color: var(--accent-gold); width: 34px; flex-shrink: 0; }
+  .matchup-team { font-weight: 600; font-size: 1.02rem; }
+  .matchup-meta { color: var(--text-muted); font-size: 0.82rem; margin: 2px 0 0 34px; }
+  .matchup-vs { color: var(--text-muted); font-size: 0.75rem; margin: 8px 0 8px 34px; }
+  .matchup-edge { color: var(--text-muted); font-size: 0.82rem; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--divider); }
+  .po-out { color: var(--text-muted); font-size: 0.85rem; margin: 12px 0 0; }
+  ul.recap { margin: 0; padding-left: 18px; font-size: 0.92rem; }
+  ul.recap li { margin-bottom: 6px; }
   footer { text-align: center; color: var(--text-muted); font-size: 0.78rem; margin-top: 48px; }
 </style>
 </head>
@@ -185,13 +198,25 @@
         </li>
   </ul>
 
+  <h2>🏟️ Playoff Picture</h2>
+<p class="po-note">Top 6 make the playoffs. Seeds 1-2 get a first-round bye.</p>
+<div class="po-label">First-round byes</div>
+<div class="matchup bye"><div class="matchup-row"><span class="seed">#1</span><span class="matchup-team">The Hebrew Hammer</span></div><div class="matchup-meta">11-3-0 &middot; Power 121.3 &middot; Point Diff +152.4</div></div>
+<div class="matchup bye"><div class="matchup-row"><span class="seed">#2</span><span class="matchup-team">Fighting Falafel</span></div><div class="matchup-meta">10-4-0 &middot; Power 129.1 &middot; Point Diff +237.0</div></div>
+<div class="po-label">Round 1 matchups</div>
+<div class="matchup"><div class="matchup-row"><span class="seed">#3</span><span class="matchup-team">Team TikTok</span></div><div class="matchup-meta">8-6-0 &middot; Power 130.6 &middot; Point Diff -90.1</div><div class="matchup-vs">vs</div><div class="matchup-row"><span class="seed">#6</span><span class="matchup-team">The Best Team</span></div><div class="matchup-meta">6-8-0 &middot; Power 135.9 &middot; Point Diff +52.2</div><div class="matchup-edge">The Best Team has the edge in both roster strength (by 5.3) and point differential.</div></div>
+<div class="matchup"><div class="matchup-row"><span class="seed">#4</span><span class="matchup-team">THE STIRRER</span></div><div class="matchup-meta">8-6-0 &middot; Power 128.5 &middot; Point Diff -7.5</div><div class="matchup-vs">vs</div><div class="matchup-row"><span class="seed">#5</span><span class="matchup-team">Team Auto-Luck</span></div><div class="matchup-meta">7-7-0 &middot; Power 134.3 &middot; Point Diff +79.2</div><div class="matchup-edge">Team Auto-Luck has the edge in both roster strength (by 5.8) and point differential.</div></div>
+<p class="po-out"><strong>Out:</strong> #7 Choo Choo (6-8-0), #8 Top G (5-9-0), #9 Pearl Onions (5-9-0), #10 The DogPound Boys (4-10-0)</p>
+<div class="po-label">Regular season recap</div>
+<ul class="recap"><li>The regular season ended with The Hebrew Hammer on top at 11-3-0, while Fighting Falafel had the biggest point differential (+237.0).</li><li>The best roster to miss the cut was Choo Choo (#2 on power score, 6-8-0), losing the tiebreaker to The Best Team.</li><li>The weakest roster in the field is The Hebrew Hammer (power score 121.3), seeded #1 and still earned a first-round bye.</li></ul>
+
   <h2>🏆 League Superlatives</h2>
   <div class="awards-grid">
     
         <div class="award-card">
           <div class="award-title">🏆 Best Record</div>
           <div class="award-main">The Hebrew Hammer</div>
-          <div class="award-sub">11-3-0 and #1 in the standings. The universe&#x27;s payment plan is paid in full</div>
+          <div class="award-sub">11-3-0, the #1 seed and a first-round bye. The universe&#x27;s payment plan is paid in full</div>
         </div>
         <div class="award-card">
           <div class="award-title">🍀 Luckiest Team</div>
@@ -234,43 +259,43 @@
   
         <div class="bio-card">
           <div class="bio-team">The Best Team</div>
-          <p class="bio-text">The Best Team is still #1 at 135.9, but the lead is down to 1.4 points after Josh Jacobs&#x27; average fell from 21.6 to 14.5 and Drake Maye vanished from every roster in the league, leaving Jordan Love (19.8) at QB. CeeDee Lamb (22.6) and Christian McCaffrey (21.9) are still elite, but he&#x27;s 6-8 on three straight losses, five spots worse than the roster deserves. Paper champion again: #1 in the power rankings, 6th in the standings, and nobody has ever been handed a trophy for a spreadsheet.</p>
+          <p class="bio-text">The Best Team is still #1 at 135.9, but the lead is down to 1.4 points after Josh Jacobs&#x27; average fell from 21.6 to 14.5 and Drake Maye vanished from every roster in the league, leaving Jordan Love (19.8) at QB. He limped in at 6-8 on three straight losses, winning a tiebreaker over Choo Choo (also 6-8) for the #6 seed. Round one is #3 Team TikTok, and he has the better roster and the better point differential, so the paper champion finally gets a chance to cash the check.</p>
         </div>
         <div class="bio-card">
           <div class="bio-team">Choo Choo</div>
-          <p class="bio-text">Choo Choo rocketed from #7 to #2 thanks to the trade with Top G: Jahmyr Gibbs (29.4, the best player in the league), Brock Purdy (22.8) and DeVonta Smith (17.1) came in for Goff, Taylor, Jefferson and Likely, and his power score jumped 7.9. The record hasn&#x27;t noticed yet at 6-8 (2-4 over the last six), five spots worse than the roster deserves. Japan taught him patience, and apparently he spent it waiting for Top G to give away the best player in the league.</p>
+          <p class="bio-text">Choo Choo rocketed from #7 to #2 on the trade with Top G: Jahmyr Gibbs (29.4, the best player in the league), Brock Purdy (22.8) and DeVonta Smith (17.1) came in for Goff, Taylor, Jefferson and Likely, and his power score jumped 7.9. It wasn&#x27;t enough for the postseason: at 6-8 he finished 7th and lost the tiebreaker for the last playoff spot to The Best Team. He owns the #2 roster in the league and will watch the playoffs from the couch, so Japan&#x27;s patience is about to get a workout.</p>
         </div>
         <div class="bio-card">
           <div class="bio-team">Team Auto-Luck</div>
-          <p class="bio-text">Team Auto-Luck is #3 on Jaxon Smith-Njigba (25.9) and Chuba Hubbard, who has climbed to 23.4, with Bryce Young (18.4) stepping in at QB. Four straight wins took him from 3-5 to 7-7 (4-2 over the last six), and his +79.2 point differential is the third-best in the league. The lock goddess has finally delivered, so the new-dad sleep schedule is somehow working.</p>
+          <p class="bio-text">Team Auto-Luck is #3 on Jaxon Smith-Njigba (25.9) and Chuba Hubbard (23.4), with Bryce Young (18.4) at QB, and four straight wins took him from 3-5 to 7-7 and the #5 seed. He faces #4 THE STIRRER in round one with the better roster (by 5.8) and the better point differential (+79.2 vs -7.5), so the lock goddess is cashing at exactly the right time.</p>
         </div>
         <div class="bio-card">
           <div class="bio-team">Team TikTok</div>
-          <p class="bio-text">Team TikTok is #4 on pure depth: nobody in the lineup is below 13.1, the highest floor in the league, and the lineup hasn&#x27;t changed since Week 9. He&#x27;s 8-6 but has lost three straight, and his -90.1 point differential is the worst of any team with a winning record, which is paying the mortgage with coupons. The tier list explaining it all is, as always, unread.</p>
+          <p class="bio-text">Team TikTok is #4 on pure depth: nobody in the lineup is below 13.1, the highest floor in the league. He&#x27;s the #3 seed at 8-6 but has lost three straight and has the worst point differential in the playoff field (-90.1), and his reward is a round-one date with The Best Team, the #1 roster in the league. The tier list explaining his path is, as always, unread.</p>
         </div>
         <div class="bio-card">
           <div class="bio-team">Fighting Falafel</div>
-          <p class="bio-text">Fighting Falafel climbed from #9 to #5 on balance (Stroud 19.6, Bijan 19.5, Higgins 17.4, and nobody under 12.1), and the record has gone 5-1 over the last six to reach 10-4. His +237.0 point differential is the best in the league by 85 points, so the curse is no longer a bug, it&#x27;s a weapon. He&#x27;s now ahead of the AI team in the pranks and chasing the TikTok team and Steve.</p>
+          <p class="bio-text">Fighting Falafel climbed from #9 to #5 on balance (Stroud 19.6, Bijan 19.5, Higgins 17.4, and nobody under 12.1) and went 5-1 over the last six to finish 10-4 as the #2 seed. His +237.0 point differential is the best in the league by 85 points, and a first-round bye means the curse gets a week off to find a new victim. He&#x27;s ahead of the AI team in the pranks and still chasing the TikTok team and Steve.</p>
         </div>
         <div class="bio-card">
           <div class="bio-team">THE STIRRER</div>
-          <p class="bio-text">THE STIRRER slipped from #3 to #6 because the supporting cast cooled off (Tuten, Olave and LaPorta all slipped), while the quarterback situation actually improved: Dak Prescott (20.9) is an upgrade on Jordan Love, who has since moved on to The Best Team, which is not something a Jets fan is used to. At 8-6 he&#x27;s tied with Team TikTok, one spot behind him in the standings, an indignity he will not be discussing.</p>
+          <p class="bio-text">THE STIRRER slipped from #3 to #6 because the supporting cast cooled off (Tuten, Olave and LaPorta all slipped), though Dak Prescott (20.9) is an upgrade on Jordan Love, who has since moved on to The Best Team. At 8-6 he&#x27;s the #4 seed, one spot behind Team TikTok despite the same record, and he faces #5 Team Auto-Luck, who have the better roster and the better point differential. Three titles say he doesn&#x27;t care what the numbers think.</p>
         </div>
         <div class="bio-card">
           <div class="bio-team">Pearl Onions</div>
-          <p class="bio-text">Pearl Onions slid to #7 and is 5-9 after five straight losses (1-5 over the last six), with Kirk Cousins (16.5) and Lamar Jackson (15.8) both stuck below 17 at QB. Puka Nacua (24.8) is the only reason the number isn&#x27;t worse, and Mike Gesicki (8.1) has now passed Kyle Pitts Sr. (7.5) to become the lowest starter in the league. The Algorithm™ has run 14 weeks of training and has a 5-9 record to show for it, which in machine learning is called overfitting to Kyle Pitts.</p>
+          <p class="bio-text">Pearl Onions slid to #7 and finished 5-9 after five straight losses (1-5 over the last six), with Kirk Cousins (16.5) and Lamar Jackson (15.8) both stuck below 17 at QB. Puka Nacua (24.8) is the only reason the number isn&#x27;t worse, and Mike Gesicki (8.1) has now passed Kyle Pitts Sr. (7.5) to become the lowest starter in the league. He&#x27;s 9th in the standings and out of the playoffs, which for The Algorithm™ is just called more training data.</p>
         </div>
         <div class="bio-card">
           <div class="bio-team">The Hebrew Hammer</div>
-          <p class="bio-text">The Hebrew Hammer is 11-3 and #1 in the standings, but the roster has slid to #8 on power score because Kyren Williams fell from 18.8 to 14.4 and Blake Corum (13.0) and Dalton Kincaid (9.8) replaced Rachaad White and Pat Freiermuth at the bottom. The power rankings say he&#x27;s seven spots luckier than his roster deserves, but a +152.4 point differential and a 5-1 run over the last six say the rankings might be the ones that are wrong. At 11-3 he can stop asking the universe for favors and start sending it invoices.</p>
+          <p class="bio-text">The Hebrew Hammer finished 11-3 as the #1 seed with a first-round bye, even though the roster slid to #8 on power score (Kyren Williams fell from 18.8 to 14.4, and Blake Corum 13.0 and Dalton Kincaid 9.8 replaced Rachaad White and Pat Freiermuth). That makes him the weakest roster in the playoff field by 7 points, but a +152.4 point differential and a 5-1 run over the last six say the rankings might be the ones that are wrong. He gets a week off to watch everyone else try to beat him.</p>
         </div>
         <div class="bio-card">
           <div class="bio-team">Top G</div>
-          <p class="bio-text">Top G is #9 after the trade with Choo Choo, which sent Jahmyr Gibbs, Brock Purdy and DeVonta Smith out for Jared Goff, Jonathan Taylor, Justin Jefferson and Isaiah Likely, and his power score dropped 7.5. He&#x27;s 5-9 but has won three straight and is 3-3 over the last six, so the free fall at least stopped. The man who works for a family Ponzi scheme just got taken in a trade, and he signed the paperwork himself.</p>
+          <p class="bio-text">Top G is #9 after the trade with Choo Choo, which sent Jahmyr Gibbs, Brock Purdy and DeVonta Smith out for Jared Goff, Jonathan Taylor, Justin Jefferson and Isaiah Likely, and his power score dropped 7.5. He finished 5-9 and 8th in the standings, out of the playoffs, though he did win three straight to end the skid. The man who works for a family Ponzi scheme just got taken in a trade, and he signed the paperwork himself.</p>
         </div>
         <div class="bio-card">
           <div class="bio-team">The DogPound Boys</div>
-          <p class="bio-text">The DogPound Boys are dead last at #10, 5 points below #9, with Josh Allen (22.7) and James Cook (19.1) carrying a lineup where Xavier Hutchinson (9.0) and Tucker Kraft (8.4) fill the last two spots. At 4-10 he&#x27;s 1-5 over the last six, and his -234.5 point differential is 130 points worse than the next-worst team, which is no longer a raid wipe, it&#x27;s an uninstall. He&#x27;d be better off grinding reputation in Azeroth, because at least that number goes up.</p>
+          <p class="bio-text">The DogPound Boys are dead last at #10, 5 points below #9, with Josh Allen (22.7) and James Cook (19.1) carrying a lineup where Xavier Hutchinson (9.0) and Tucker Kraft (8.4) fill the last two spots. He finished 4-10 (1-5 over the last six) with a -234.5 point differential, 130 points worse than the next-worst team, so the offseason starts now. He&#x27;d be better off grinding reputation in Azeroth, because at least that number goes up.</p>
         </div>
 
   <footer>Generated automatically from ESPN league data.</footer>
