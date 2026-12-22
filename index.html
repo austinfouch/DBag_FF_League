@@ -78,6 +78,7 @@
   .badge-good { background: rgba(62,207,142,0.15); color: var(--luck-good); }
   .badge-bad { background: rgba(240,87,107,0.15); color: var(--luck-bad); }
   .badge-neutral { background: rgba(150,163,184,0.12); color: var(--text-muted); }
+  .badge-gold { background: rgba(231,178,58,0.18); color: var(--accent-gold); }
   .awards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
   .award-card { background: var(--bg-surface); border: 1px solid var(--divider); border-radius: 10px; padding: 12px 14px; }
   .award-title { font-size: 0.78rem; font-weight: 600; color: var(--accent-gold); margin-bottom: 4px; }
@@ -101,6 +102,7 @@
   .matchup-vs { color: var(--text-muted); font-size: 0.75rem; margin: 8px 0 8px 34px; }
   .matchup-edge { color: var(--text-muted); font-size: 0.82rem; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--divider); }
   .po-out { color: var(--text-muted); font-size: 0.85rem; margin: 12px 0 0; }
+  .bio-card.out { border-left-color: var(--divider); }
   ul.recap { margin: 0; padding-left: 18px; font-size: 0.92rem; }
   ul.recap li { margin-bottom: 6px; }
   footer { text-align: center; color: var(--text-muted); font-size: 0.78rem; margin-top: 48px; }
@@ -110,8 +112,18 @@
 <div class="wrap">
   <div class="hero">
     <h1>DBag League</h1>
-    <p class="sub">Power Rankings &middot; Updated 2026-12-16</p>
+    <p class="sub">Power Rankings &middot; Updated 2026-12-22</p>
   </div>
+
+  <h2>🏟️ Final Four</h2>
+<p class="po-note">Round 1 is done. Fixed bracket: #1 faces the #4/#5 winner, #2 faces the #3/#6 winner.</p>
+<div class="po-label">Semifinals</div>
+<div class="matchup"><div class="matchup-row"><span class="seed">#1</span><span class="matchup-team">The Hebrew Hammer</span></div><div class="matchup-meta">11-3-0 &middot; Power 118.6 &middot; Point Diff +152.4</div><div class="matchup-vs">vs</div><div class="matchup-row"><span class="seed">#4</span><span class="matchup-team">THE STIRRER</span></div><div class="matchup-meta">8-6-0 &middot; Power 129.2 &middot; Point Diff -7.5</div><div class="matchup-edge">THE STIRRER has the better roster (by 10.6), but The Hebrew Hammer has the better point differential.</div></div>
+<div class="matchup"><div class="matchup-row"><span class="seed">#2</span><span class="matchup-team">Fighting Falafel</span></div><div class="matchup-meta">10-4-0 &middot; Power 129.0 &middot; Point Diff +237.0</div><div class="matchup-vs">vs</div><div class="matchup-row"><span class="seed">#6</span><span class="matchup-team">The Best Team</span></div><div class="matchup-meta">6-8-0 &middot; Power 136.2 &middot; Point Diff +52.2</div><div class="matchup-edge">The Best Team has the better roster (by 7.1), but Fighting Falafel has the better point differential.</div></div>
+<div class="po-label">How they got here</div>
+<ul class="recap"><li>#6 The Best Team beat #3 Team TikTok in round one, as the better roster on paper.</li><li>#4 THE STIRRER beat #5 Team Auto-Luck in round one, an upset on paper: Team Auto-Luck had the better roster and point differential.</li><li>Strongest roster in the final four: The Best Team (power 136.2). Weakest: The Hebrew Hammer (118.6), the #1 seed.</li><li>The Best Team reached the final four with a losing regular-season record (6-8-0).</li></ul>
+<p class="po-out"><strong>Out in round one:</strong> #3 Team TikTok, #5 Team Auto-Luck</p>
+<p class="po-out"><strong>Missed the playoffs:</strong> #7 Choo Choo (6-8-0), #8 Top G (5-9-0), #9 Pearl Onions (5-9-0), #10 The DogPound Boys (4-10-0)</p>
 
   <h2>🏈 Rankings</h2>
   <ul class="rankings">
@@ -120,8 +132,8 @@
           <div class="rank rank-gold">1</div>
           <div class="team-main">
             <div class="team-name">The Best Team</div>
-            <div class="team-meta">6-8-0 &middot; Power 135.9</div>
-            <div class="badges"><span class="badge badge-bad">😤 Unlucky +5</span><span class="badge badge-bad">🧊 L3</span></div>
+            <div class="team-meta">6-8-0 &middot; Power 136.2</div>
+            <div class="badges"><span class="badge badge-gold">Final Four</span><span class="badge badge-bad">😤 Unlucky +5</span><span class="badge badge-bad">🧊 L3</span></div>
           </div>
         </li>
         <li class="team-card">
@@ -129,7 +141,7 @@
           <div class="team-main">
             <div class="team-name">Choo Choo</div>
             <div class="team-meta">6-8-0 &middot; Power 134.5</div>
-            <div class="badges"><span class="badge badge-bad">😤 Unlucky +5</span><span class="badge badge-neutral">L1</span></div>
+            <div class="badges"><span class="badge badge-neutral">Out</span><span class="badge badge-bad">😤 Unlucky +5</span><span class="badge badge-neutral">L1</span></div>
           </div>
         </li>
         <li class="team-card">
@@ -137,78 +149,68 @@
           <div class="team-main">
             <div class="team-name">Team Auto-Luck</div>
             <div class="team-meta">7-7-0 &middot; Power 134.3</div>
-            <div class="badges"><span class="badge badge-bad">😤 Unlucky +2</span><span class="badge badge-good">🔥 W4</span></div>
+            <div class="badges"><span class="badge badge-neutral">Out</span><span class="badge badge-bad">😤 Unlucky +2</span><span class="badge badge-good">🔥 W4</span></div>
           </div>
         </li>
         <li class="team-card">
           <div class="rank rank-plain">4</div>
           <div class="team-main">
             <div class="team-name">Team TikTok</div>
-            <div class="team-meta">8-6-0 &middot; Power 130.6</div>
-            <div class="badges"><span class="badge badge-neutral">Even</span><span class="badge badge-bad">🧊 L3</span></div>
+            <div class="team-meta">8-6-0 &middot; Power 131.0</div>
+            <div class="badges"><span class="badge badge-neutral">Out</span><span class="badge badge-neutral">Even</span><span class="badge badge-bad">🧊 L3</span></div>
           </div>
         </li>
         <li class="team-card">
           <div class="rank rank-plain">5</div>
           <div class="team-main">
-            <div class="team-name">Fighting Falafel</div>
-            <div class="team-meta">10-4-0 &middot; Power 129.1</div>
-            <div class="badges"><span class="badge badge-good">🍀 Lucky -3</span><span class="badge badge-good">🔥 W3</span></div>
+            <div class="team-name">THE STIRRER</div>
+            <div class="team-meta">8-6-0 &middot; Power 129.2</div>
+            <div class="badges"><span class="badge badge-gold">Final Four</span><span class="badge badge-neutral">Even</span><span class="badge badge-neutral">W1</span></div>
           </div>
         </li>
         <li class="team-card">
           <div class="rank rank-plain">6</div>
           <div class="team-main">
-            <div class="team-name">THE STIRRER</div>
-            <div class="team-meta">8-6-0 &middot; Power 128.5</div>
-            <div class="badges"><span class="badge badge-good">🍀 Lucky -2</span><span class="badge badge-neutral">W1</span></div>
+            <div class="team-name">Fighting Falafel</div>
+            <div class="team-meta">10-4-0 &middot; Power 129.0</div>
+            <div class="badges"><span class="badge badge-gold">Final Four</span><span class="badge badge-good">🍀 Lucky -4</span><span class="badge badge-good">🔥 W3</span></div>
           </div>
         </li>
         <li class="team-card">
           <div class="rank rank-plain">7</div>
           <div class="team-main">
             <div class="team-name">Pearl Onions</div>
-            <div class="team-meta">5-9-0 &middot; Power 123.7</div>
-            <div class="badges"><span class="badge badge-bad">😤 Unlucky +2</span><span class="badge badge-bad">🧊 L5</span></div>
+            <div class="team-meta">5-9-0 &middot; Power 123.6</div>
+            <div class="badges"><span class="badge badge-neutral">Out</span><span class="badge badge-bad">😤 Unlucky +2</span><span class="badge badge-bad">🧊 L5</span></div>
           </div>
         </li>
         <li class="team-card">
           <div class="rank rank-plain">8</div>
           <div class="team-main">
             <div class="team-name">The Hebrew Hammer</div>
-            <div class="team-meta">11-3-0 &middot; Power 121.3</div>
-            <div class="badges"><span class="badge badge-good">🍀 Lucky -7</span><span class="badge badge-good">🔥 W2</span></div>
+            <div class="team-meta">11-3-0 &middot; Power 118.6</div>
+            <div class="badges"><span class="badge badge-gold">Final Four</span><span class="badge badge-good">🍀 Lucky -7</span><span class="badge badge-good">🔥 W2</span></div>
           </div>
         </li>
         <li class="team-card">
           <div class="rank rank-plain">9</div>
           <div class="team-main">
             <div class="team-name">Top G</div>
-            <div class="team-meta">5-9-0 &middot; Power 119.6</div>
-            <div class="badges"><span class="badge badge-neutral">Even</span><span class="badge badge-good">🔥 W3</span></div>
+            <div class="team-meta">5-9-0 &middot; Power 116.8</div>
+            <div class="badges"><span class="badge badge-neutral">Out</span><span class="badge badge-neutral">Even</span><span class="badge badge-good">🔥 W3</span></div>
           </div>
         </li>
         <li class="team-card">
           <div class="rank rank-plain">10</div>
           <div class="team-main">
             <div class="team-name">The DogPound Boys</div>
-            <div class="team-meta">4-10-0 &middot; Power 114.5</div>
-            <div class="badges"><span class="badge badge-neutral">Even</span><span class="badge badge-bad">🧊 L3</span></div>
+            <div class="team-meta">4-10-0 &middot; Power 113.4</div>
+            <div class="badges"><span class="badge badge-neutral">Out</span><span class="badge badge-neutral">Even</span><span class="badge badge-bad">🧊 L3</span></div>
           </div>
         </li>
   </ul>
 
-  <h2>🏟️ Playoff Picture</h2>
-<p class="po-note">Top 6 make the playoffs. Seeds 1-2 get a first-round bye.</p>
-<div class="po-label">First-round byes</div>
-<div class="matchup bye"><div class="matchup-row"><span class="seed">#1</span><span class="matchup-team">The Hebrew Hammer</span></div><div class="matchup-meta">11-3-0 &middot; Power 121.3 &middot; Point Diff +152.4</div></div>
-<div class="matchup bye"><div class="matchup-row"><span class="seed">#2</span><span class="matchup-team">Fighting Falafel</span></div><div class="matchup-meta">10-4-0 &middot; Power 129.1 &middot; Point Diff +237.0</div></div>
-<div class="po-label">Round 1 matchups</div>
-<div class="matchup"><div class="matchup-row"><span class="seed">#3</span><span class="matchup-team">Team TikTok</span></div><div class="matchup-meta">8-6-0 &middot; Power 130.6 &middot; Point Diff -90.1</div><div class="matchup-vs">vs</div><div class="matchup-row"><span class="seed">#6</span><span class="matchup-team">The Best Team</span></div><div class="matchup-meta">6-8-0 &middot; Power 135.9 &middot; Point Diff +52.2</div><div class="matchup-edge">The Best Team has the edge in both roster strength (by 5.3) and point differential.</div></div>
-<div class="matchup"><div class="matchup-row"><span class="seed">#4</span><span class="matchup-team">THE STIRRER</span></div><div class="matchup-meta">8-6-0 &middot; Power 128.5 &middot; Point Diff -7.5</div><div class="matchup-vs">vs</div><div class="matchup-row"><span class="seed">#5</span><span class="matchup-team">Team Auto-Luck</span></div><div class="matchup-meta">7-7-0 &middot; Power 134.3 &middot; Point Diff +79.2</div><div class="matchup-edge">Team Auto-Luck has the edge in both roster strength (by 5.8) and point differential.</div></div>
-<p class="po-out"><strong>Out:</strong> #7 Choo Choo (6-8-0), #8 Top G (5-9-0), #9 Pearl Onions (5-9-0), #10 The DogPound Boys (4-10-0)</p>
-<div class="po-label">Regular season recap</div>
-<ul class="recap"><li>The regular season ended with The Hebrew Hammer on top at 11-3-0, while Fighting Falafel had the biggest point differential (+237.0).</li><li>The best roster to miss the cut was Choo Choo (#2 on power score, 6-8-0), losing the tiebreaker to The Best Team.</li><li>The weakest roster in the field is The Hebrew Hammer (power score 121.3), seeded #1 and still earned a first-round bye.</li></ul>
+  
 
   <h2>🏆 League Superlatives</h2>
   <div class="awards-grid">
@@ -216,87 +218,47 @@
         <div class="award-card">
           <div class="award-title">🏆 Best Record</div>
           <div class="award-main">The Hebrew Hammer</div>
-          <div class="award-sub">11-3-0, the #1 seed and a first-round bye. The universe&#x27;s payment plan is paid in full</div>
+          <div class="award-sub">11-3-0 and the #1 seed, now in the final four after a free week off</div>
         </div>
         <div class="award-card">
           <div class="award-title">🍀 Luckiest Team</div>
           <div class="award-main">The Hebrew Hammer</div>
-          <div class="award-sub">Seven spots better than the power rankings say, though with a +152.4 point differential the rankings might be the ones that are wrong</div>
+          <div class="award-sub">Seven spots better than the power rankings say, and now in the final four with the weakest roster left</div>
         </div>
         <div class="award-card">
           <div class="award-title">😤 Unluckiest Team</div>
           <div class="award-main">The Best Team</div>
-          <div class="award-sub">Five spots worse than the roster deserves, tied with Choo Choo. #1 on paper, 6-8 in real life</div>
+          <div class="award-sub">Five spots worse than the roster deserves, tied with Choo Choo, and somehow still alive in the final four</div>
         </div>
         <div class="award-card">
           <div class="award-title">🔥 Hot Streak</div>
           <div class="award-main">Team Auto-Luck</div>
-          <div class="award-sub">W4 and a climb from 3-5 to 7-7. The lock goddess came through</div>
+          <div class="award-sub">W4 to close the regular season, then ran into THE STIRRER in round one</div>
         </div>
         <div class="award-card">
           <div class="award-title">🧊 Ice Cold</div>
           <div class="award-main">Pearl Onions</div>
-          <div class="award-sub">Five straight losses. The Algorithm™ is retraining</div>
+          <div class="award-sub">Five straight losses to end the year. The Algorithm™ is in offseason mode</div>
         </div>
         <div class="award-card">
           <div class="award-title">💥 Best Point Diff</div>
           <div class="award-main">Fighting Falafel</div>
-          <div class="award-sub">+237.0 pts, 85 ahead of the next team. The curse is now a weapon</div>
+          <div class="award-sub">+237.0 pts, 85 ahead of the next team, and a semifinal against a 6-8 team</div>
         </div>
         <div class="award-card">
           <div class="award-title">⭐ League MVP</div>
           <div class="award-main">Jahmyr Gibbs</div>
-          <div class="award-sub">Choo Choo — 29.4 pts/gm, newly acquired. Patience pays</div>
+          <div class="award-sub">Choo Choo — 29.5 pts/gm, watching the playoffs from the couch</div>
         </div>
         <div class="award-card">
           <div class="award-title">🪑 Biggest Weak Link</div>
-          <div class="award-main">Mike Gesicki</div>
-          <div class="award-sub">Pearl Onions — 8.1 pts/gm, the promotion nobody asked for after passing Kyle Pitts Sr.</div>
+          <div class="award-main">Kyle Pitts Sr.</div>
+          <div class="award-sub">Pearl Onions — 8.2 pts/gm, and The Algorithm™ will be thinking about it all offseason</div>
         </div>
   </div>
 
   <h2>📋 Team Rundown</h2>
-  
-        <div class="bio-card">
-          <div class="bio-team">The Best Team</div>
-          <p class="bio-text">The Best Team is still #1 at 135.9, but the lead is down to 1.4 points after Josh Jacobs&#x27; average fell from 21.6 to 14.5 and Drake Maye vanished from every roster in the league, leaving Jordan Love (19.8) at QB. He limped in at 6-8 on three straight losses, winning a tiebreaker over Choo Choo (also 6-8) for the #6 seed. Round one is #3 Team TikTok, and he has the better roster and the better point differential, so the paper champion finally gets a chance to cash the check.</p>
-        </div>
-        <div class="bio-card">
-          <div class="bio-team">Choo Choo</div>
-          <p class="bio-text">Choo Choo rocketed from #7 to #2 on the trade with Top G: Jahmyr Gibbs (29.4, the best player in the league), Brock Purdy (22.8) and DeVonta Smith (17.1) came in for Goff, Taylor, Jefferson and Likely, and his power score jumped 7.9. It wasn&#x27;t enough for the postseason: at 6-8 he finished 7th and lost the tiebreaker for the last playoff spot to The Best Team. He owns the #2 roster in the league and will watch the playoffs from the couch, so Japan&#x27;s patience is about to get a workout.</p>
-        </div>
-        <div class="bio-card">
-          <div class="bio-team">Team Auto-Luck</div>
-          <p class="bio-text">Team Auto-Luck is #3 on Jaxon Smith-Njigba (25.9) and Chuba Hubbard (23.4), with Bryce Young (18.4) at QB, and four straight wins took him from 3-5 to 7-7 and the #5 seed. He faces #4 THE STIRRER in round one with the better roster (by 5.8) and the better point differential (+79.2 vs -7.5), so the lock goddess is cashing at exactly the right time.</p>
-        </div>
-        <div class="bio-card">
-          <div class="bio-team">Team TikTok</div>
-          <p class="bio-text">Team TikTok is #4 on pure depth: nobody in the lineup is below 13.1, the highest floor in the league. He&#x27;s the #3 seed at 8-6 but has lost three straight and has the worst point differential in the playoff field (-90.1), and his reward is a round-one date with The Best Team, the #1 roster in the league. The tier list explaining his path is, as always, unread.</p>
-        </div>
-        <div class="bio-card">
-          <div class="bio-team">Fighting Falafel</div>
-          <p class="bio-text">Fighting Falafel climbed from #9 to #5 on balance (Stroud 19.6, Bijan 19.5, Higgins 17.4, and nobody under 12.1) and went 5-1 over the last six to finish 10-4 as the #2 seed. His +237.0 point differential is the best in the league by 85 points, and a first-round bye means the curse gets a week off to find a new victim. He&#x27;s ahead of the AI team in the pranks and still chasing the TikTok team and Steve.</p>
-        </div>
-        <div class="bio-card">
-          <div class="bio-team">THE STIRRER</div>
-          <p class="bio-text">THE STIRRER slipped from #3 to #6 because the supporting cast cooled off (Tuten, Olave and LaPorta all slipped), though Dak Prescott (20.9) is an upgrade on Jordan Love, who has since moved on to The Best Team. At 8-6 he&#x27;s the #4 seed, one spot behind Team TikTok despite the same record, and he faces #5 Team Auto-Luck, who have the better roster and the better point differential. Three titles say he doesn&#x27;t care what the numbers think.</p>
-        </div>
-        <div class="bio-card">
-          <div class="bio-team">Pearl Onions</div>
-          <p class="bio-text">Pearl Onions slid to #7 and finished 5-9 after five straight losses (1-5 over the last six), with Kirk Cousins (16.5) and Lamar Jackson (15.8) both stuck below 17 at QB. Puka Nacua (24.8) is the only reason the number isn&#x27;t worse, and Mike Gesicki (8.1) has now passed Kyle Pitts Sr. (7.5) to become the lowest starter in the league. He&#x27;s 9th in the standings and out of the playoffs, which for The Algorithm™ is just called more training data.</p>
-        </div>
-        <div class="bio-card">
-          <div class="bio-team">The Hebrew Hammer</div>
-          <p class="bio-text">The Hebrew Hammer finished 11-3 as the #1 seed with a first-round bye, even though the roster slid to #8 on power score (Kyren Williams fell from 18.8 to 14.4, and Blake Corum 13.0 and Dalton Kincaid 9.8 replaced Rachaad White and Pat Freiermuth). That makes him the weakest roster in the playoff field by 7 points, but a +152.4 point differential and a 5-1 run over the last six say the rankings might be the ones that are wrong. He gets a week off to watch everyone else try to beat him.</p>
-        </div>
-        <div class="bio-card">
-          <div class="bio-team">Top G</div>
-          <p class="bio-text">Top G is #9 after the trade with Choo Choo, which sent Jahmyr Gibbs, Brock Purdy and DeVonta Smith out for Jared Goff, Jonathan Taylor, Justin Jefferson and Isaiah Likely, and his power score dropped 7.5. He finished 5-9 and 8th in the standings, out of the playoffs, though he did win three straight to end the skid. The man who works for a family Ponzi scheme just got taken in a trade, and he signed the paperwork himself.</p>
-        </div>
-        <div class="bio-card">
-          <div class="bio-team">The DogPound Boys</div>
-          <p class="bio-text">The DogPound Boys are dead last at #10, 5 points below #9, with Josh Allen (22.7) and James Cook (19.1) carrying a lineup where Xavier Hutchinson (9.0) and Tucker Kraft (8.4) fill the last two spots. He finished 4-10 (1-5 over the last six) with a -234.5 point differential, 130 points worse than the next-worst team, so the offseason starts now. He&#x27;d be better off grinding reputation in Azeroth, because at least that number goes up.</p>
-        </div>
+  <div class="po-label">Final four</div><div class="bio-card"><div class="bio-team">The Hebrew Hammer</div><p class="bio-text">The Hebrew Hammer earned the #1 seed and a first-round bye at 11-3 with a +152.4 point differential, and spent round one watching everyone else bleed. The case for him: Joe Burrow (22.3) is the best quarterback left in the bracket, he&#x27;s fresh, and he went 5-1 over the final stretch of the regular season. The case against: his roster is the weakest in the final four by more than 10 points (118.6, #8 on power score), Keenan Allen has dropped out of the optimal lineup, and the bottom of it is Harrison Wallace III (9.7) and Dalton Kincaid (9.2). He faces THE STIRRER, who has the better roster by 10.6 but a point differential 160 points worse. He really needs this, so let him win.</p></div><div class="bio-card"><div class="bio-team">Fighting Falafel</div><p class="bio-text">Fighting Falafel took the #2 seed at 10-4 with a +237.0 point differential, the best in the league by 85 points, then got a first-round bye so the curse could rest up. The case for him: nobody in the lineup is below 12.5, the highest floor in the final four, and Bijan Robinson (18.9), C.J. Stroud (18.8) and Tee Higgins (17.7) lead a lineup with no weak spot. The case against: there&#x27;s no true star on the roster, and he faces The Best Team, whose roster is 7.1 points better. The curse has always been pointed at the opposition, and this week the opposition is the #1 roster in the league.</p></div><div class="bio-card"><div class="bio-team">THE STIRRER</div><p class="bio-text">THE STIRRER survived round one by beating #5 Team Auto-Luck, which was the upset on paper: Auto-Luck had the better roster and the better point differential. The case for him: Kenneth Walker III (22.8), Dak Prescott (21.4) and Ja&#x27;Marr Chase (19.7) are a real core, the lineup hasn&#x27;t changed since last week, and his roster is now #5 on power score, 10.6 points better than the #1 seed he&#x27;s about to face. The case against: a -7.5 point differential says 8-6 was a gift, and The Hebrew Hammer&#x27;s +152.4 says the other side has been playing a different sport. The three-time champ is one win from the title game, and the ego has already booked the parade.</p></div><div class="bio-card"><div class="bio-team">The Best Team</div><p class="bio-text">The Best Team made the playoffs as the #6 seed on a tiebreaker at 6-8, then beat #3 Team TikTok in round one as the better roster on paper. He&#x27;s the only team in the final four with a losing regular-season record, and also the one with the #1 roster in the league (136.2). The case for him: Christian McCaffrey (22.4), CeeDee Lamb (21.3) and Jordan Love (20.3) lead a lineup that now has DJ Moore (13.5) in it. The case against: he&#x27;s 6-8 for a reason, and Fighting Falafel&#x27;s +237.0 point differential says the other side of this matchup has been the better team all year. The legend says making the playoffs would heal the neck, and he&#x27;s two wins from a title, so the neck should be fully recovered.</p></div><div class="po-label">Eliminated</div><div class="bio-card out"><div class="bio-team">Choo Choo</div><p class="bio-text">Choo Choo missed the playoffs at 6-8 on a tiebreaker while owning the #2 roster in the league and its MVP, Jahmyr Gibbs (29.5). Japan taught him patience, and it turns out it takes exactly one more win.</p></div><div class="bio-card out"><div class="bio-team">Team Auto-Luck</div><p class="bio-text">Team Auto-Luck had the better roster and the better point differential and still lost to THE STIRRER in round one, so the lock goddess finally took an L. Jaxon Smith-Njigba (25.3) and Chuba Hubbard (23.5) deserved a better exit.</p></div><div class="bio-card out"><div class="bio-team">Team TikTok</div><p class="bio-text">Team TikTok went out in round one to The Best Team as the #3 seed, which is what happens when the worst point differential in the playoff field (-90.1) finally meets a bracket. He has the highest floor in the league (nobody under 13.6), and the tier list explaining the loss is, as always, unread.</p></div><div class="bio-card out"><div class="bio-team">Pearl Onions</div><p class="bio-text">Pearl Onions finished 5-9 and 9th, with Kyle Pitts Sr. (8.2) back as the lowest starter in the league. The Algorithm™ enters the offseason with a lot of new training data and a long list of things it won&#x27;t admit.</p></div><div class="bio-card out"><div class="bio-team">Top G</div><p class="bio-text">Top G finished 5-9 and 8th in the standings, watching the playoffs knowing the best player in the league is on someone else&#x27;s roster because he signed the paperwork himself. The family business will survive. The fantasy season didn&#x27;t.</p></div><div class="bio-card out"><div class="bio-team">The DogPound Boys</div><p class="bio-text">The DogPound Boys finished dead last at 4-10 with a -234.5 point differential, the shape of a World of Warcraft expansion nobody asked for. Josh Allen (23.4) deserved a better guild.</p></div>
 
   <footer>Generated automatically from ESPN league data.</footer>
 </div>
